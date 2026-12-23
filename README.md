@@ -1,16 +1,31 @@
-# React + Vite
+# SpendFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern personal finance and expense tracking dashboard built with **React**, **Vite**, **Framer Motion**, and **Recharts**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Overview & Telemetry:** Animated KPI cards, monthly spending trends (`Current` vs. `Previous`), and category breakdown donut chart.
+- **Transactions Management:** Searchable and filterable transaction table with instant expense creation modal and deletion.
+- **Theme Support:** Dirty White (`light`) default theme with Dark Mode toggle persisted in `localStorage`.
+- **CSV Import & Export:** Export transactions to CSV, import existing CSV records, or reset demo data anytime.
+- **Toast Notifications:** Live status feedback for expense updates, CSV actions, and demo resets.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** React + Vite
+- **Charts:** Recharts
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Scripts
+
+- `npm run dev` — Start local development server
+- `npm run build` — Build for production
+- `npm run lint` — Run `oxlint`
